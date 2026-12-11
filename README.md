@@ -4,7 +4,7 @@ A Flutter bill and tip calculator built for **InternCircle App Development — P
 
 ## Screenshot
 
-![Tip Calculator](screenshots/Tip%20Calculator.png)
+<img src="screenshots/Tip%20Calculator.png" alt="Tip Calculator" width="300" />
 
 ## Features
 
