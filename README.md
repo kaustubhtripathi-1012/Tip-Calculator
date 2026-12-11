@@ -23,7 +23,8 @@ A Flutter bill and tip calculator built for **InternCircle App Development — P
 
 1. Open [DartPad](https://dartpad.dev).
 2. Copy the contents of `material.dart` into the DartPad editor.
-3. Click **Run** and resize the output panel to test at phone width.
+3. Rename the file from `main.dart` to `material.dart` (or ensure the import uses `package:flutter/material.dart`).
+4. Click **Run** and resize the output panel to test at phone width.
 
 ## Test Cases
 
